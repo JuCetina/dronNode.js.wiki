@@ -15,4 +15,4 @@ node server.js
 
 127.0.0.1:8080
 
-**Al dar click en los links de opciones.html se pueden ver en consola los mensajes que tienen que ver con el inicio del servidor, la acción que estamos realizando y el estado actual de la batería del Dron.
+**Al dar click en los links de opciones.html se pueden ver en consola los mensajes que tienen que ver con la acción que estamos realizando y el estado actual de la batería del Dron.
