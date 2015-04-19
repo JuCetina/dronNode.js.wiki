@@ -2,8 +2,8 @@
 
 2. En la consola, dentro de la carpeta del proyecto instalar express y la librería para controlar el Dron
 
-npm install express
-npm install ar-drone
+<p>npm install express</p>
+<p>npm install ar-drone</p>
 
 3. El Dron genera una red wifi, nos debemos conectar a ella.
 
